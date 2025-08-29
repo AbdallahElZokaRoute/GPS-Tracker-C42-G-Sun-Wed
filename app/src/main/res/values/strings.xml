@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">GPS Tracker C42 G Sun Wed</string>
+    <string name="location_permission_denied">Location Permission Denied</string>
+    <string name="gps_tracker_needs_the_location_permission_to_find_nearest_drivers">GPS Tracker Needs the location permission to find nearest drivers.</string>
+    <string name="i_understand">I understand</string>
+    <string name="no">No</string>
+    <string name="your_current_location">Your Current Location</string>
+</resources>
